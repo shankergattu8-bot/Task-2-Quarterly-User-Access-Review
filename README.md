@@ -1,2 +1,2 @@
 # Task-2-Quarterly-User-Access-Review
-Who has access and who left access from above two files
+above two files give you persons who has active and left access
